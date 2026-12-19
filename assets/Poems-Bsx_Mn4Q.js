@@ -1,4 +1,25 @@
-import{j as e}from"./vendor-DfDndEmu.js";import{F as s}from"./Footer-B0ydktde.js";const o=[{title:"The Effort it takes to talk",body:`A rushing bee
+import{j as e}from"./vendor-CDGHUcvu.js";import{F as n,P as i}from"./Footer-BRQiRkZA.js";const o=[{title:"two voices on one tongue",body:`speak for this is the job,
+trout about from dusk to dawn,
+the practice built the strength that hung,
+reach the end before it can lunge,
+don't be fooled by its promise,
+only this is what brings bliss,
+it seeks to linger like a cyst,
+don't let it be missed.
+
+a breath of life is all the need,
+fighting for air hasn't caused retreat,
+the presence is there, this needs to speak,
+speak for the job is this,
+from dawn to dusk, this'll trout about,
+for its this voice who deserves to shout.
+
+thr crushing waves that drown the shout,
+a dull duel fights it out,
+crumbles leaves that crack in drought,
+jumbles sound to chew the gap,
+not a thing wins when the bell sounds,
+yet again, the shout drowns.`},{title:"The Effort it takes to talk",body:`A rushing bee
 Focused to leave,
 a compelling action,
 creates an addictive breath
@@ -94,4 +115,4 @@ the wounds, infected.
 the face, mangled.
 the body, altered.
 all of the above,
-and no regrets.`}],i=()=>e.jsxs("main",{className:"max-w-3xl px-5 mx-auto relative p-4 font-google",children:[e.jsxs("section",{className:"py-5 text-start",children:[e.jsxs("h1",{className:"text-4xl mb-8 flex justify-between font-bold",children:["works written by me ",e.jsx("a",{href:"/",className:"justify-center items-center font-light link",children:"home"})]}),e.jsx("div",{className:"h-px w-full self-center bg-white/20 my-6"}),o.map((t,n)=>e.jsxs("div",{className:"flex flex-col",children:[e.jsxs("article",{className:"poem lowercase",children:[e.jsx("h1",{className:"mb-4 text-lg font-bold",children:t.title}),e.jsx("div",{className:"whitespace-pre-line",children:t.body})]}),n<o.length-1&&e.jsx("div",{className:"h-px w-full self-center bg-white/20 my-6"})]},t.title))]}),e.jsx(s,{})]});export{i as default};
+and no regrets.`}],r=()=>e.jsxs(e.Fragment,{children:[e.jsxs("main",{className:"screen",children:[e.jsxs("section",{className:"py-5 text-start",children:[e.jsxs("h1",{className:"text-4xl mb-8 flex justify-between font-bold",children:["poems written by me"," ",e.jsx("a",{href:"/",className:"justify-center items-center font-light link",children:"home"})]}),e.jsx("div",{className:"h-px w-full self-center bg-white/20 my-6"}),o.map((t,s)=>e.jsxs("div",{className:"flex flex-col",children:[e.jsxs("article",{className:"poem lowercase",children:[e.jsx("h1",{className:"mb-4 text-lg font-bold",children:t.title}),e.jsx("div",{className:"whitespace-pre-line",children:t.body})]}),s<o.length-1&&e.jsx("div",{className:"h-px w-full self-center bg-white/20 my-6"})]},t.title))]}),e.jsx(n,{})]}),e.jsx(i,{})]});export{r as default};
