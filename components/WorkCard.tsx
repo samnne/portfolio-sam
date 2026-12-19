@@ -11,9 +11,7 @@ type WorkModalProps = {
 
 const isJob = (item: Job | ProjectCard): item is Job => "company" in item;
 
-const Divider = () => (
-  <div className="h-px w-full self-center bg-white/20 my-4"></div>
-);
+const Divider = () => <div className="h-px w-full self-center bg-white/20 my-4"></div>;
 
 const WorkCard = ({ item, onClose }: WorkModalProps) => {
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -114,10 +112,7 @@ const WorkCard = ({ item, onClose }: WorkModalProps) => {
           variants={panelVariants}
           className="relative w-full max-w-3xl max-h-[85vh] overflow-y-auto bg-white border border-white/20 p-5 font-inter"
         >
-          <m.div
-            variants={itemVariants}
-            className="flex justify-between items-start gap-4"
-          >
+          <m.div variants={itemVariants} className="flex justify-between items-start gap-4">
             <div className="flex gap-2">
               {item.logo && (
                 <img
@@ -136,12 +131,7 @@ const WorkCard = ({ item, onClose }: WorkModalProps) => {
                 {subtitle && <p className="text-sm mt-1">{subtitle}</p>}
               </div>
             </div>
-            <button
-              ref={closeRef}
-              type="button"
-              onClick={onClose}
-              className="link font-light"
-            >
+            <button ref={closeRef} type="button" onClick={onClose} className="link font-light">
               close
             </button>
           </m.div>
@@ -158,7 +148,7 @@ const WorkCard = ({ item, onClose }: WorkModalProps) => {
 
           <Divider />
 
-          {image && image.includes("png") ? (
+          {image.length !== 0 && image.includes("png") ? (
             <m.img
               variants={itemVariants}
               src={image}
@@ -166,19 +156,21 @@ const WorkCard = ({ item, onClose }: WorkModalProps) => {
               decoding="async"
               className="w-full max-h-80 object-contain border border-background/20 mb-4"
             />
-          ) : (
-            <video className="w-full max-h-100 object-contain border border-background/20 mb-4" controls autoPlay poster={"../src/assets/morph.jpg"}>
-            
+          ) : image.length !== 0 ? (
+            <video
+              className="w-full max-h-100 object-contain border border-background/20 mb-4"
+              autoPlay
+              muted
+            >
               <source src={image} type="video/mp4" />
               Your browser does not support the HTML video tag.
             </video>
+          ) : (
+            <div></div>
           )}
 
           {job ? (
-            <m.ul
-              variants={listVariants}
-              className="flex flex-col gap-2 text-sm list-disc pl-5"
-            >
+            <m.ul variants={listVariants} className="flex flex-col gap-2 text-sm list-disc pl-5">
               {item.bullets.map((bullet, i) => (
                 <m.li key={i} variants={itemVariants}>
                   {bullet}
@@ -186,18 +178,12 @@ const WorkCard = ({ item, onClose }: WorkModalProps) => {
               ))}
             </m.ul>
           ) : (
-            <m.p
-              variants={itemVariants}
-              className="text-sm text-background/70 whitespace-pre-line"
-            >
+            <m.p variants={itemVariants} className="text-sm text-background/70 whitespace-pre-line">
               {item.description}
             </m.p>
           )}
 
-          <m.div
-            variants={listVariants}
-            className="flex flex-wrap items-center gap-1 mt-4"
-          >
+          <m.div variants={listVariants} className="flex flex-wrap items-center gap-1 mt-4">
             {tags.map((tag) => (
               <m.span
                 key={tag}
@@ -214,13 +200,7 @@ const WorkCard = ({ item, onClose }: WorkModalProps) => {
               <Divider />
               <m.div variants={itemVariants} className="flex gap-4 text-sm">
                 {links.map((l) => (
-                  <a
-                    key={l.label}
-                    href={l.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="link"
-                  >
+                  <a key={l.label} href={l.href} target="_blank" rel="noreferrer" className="link">
                     {l.label}
                   </a>
                 ))}

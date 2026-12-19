@@ -14,9 +14,13 @@ import uvsdlogo from "../src/assets/uvsdlogo.jpeg";
 import benny from "../src/assets/benny.png";
 import transit_app_png from "../src/assets/utransit.png";
 import morphai_png from "../src/assets/morphdemo.mp4";
+import sap_logo from "../src/assets/SAP-Logo.png";
+
+import udigi_mov from "../src/assets/udigi.MOV";
+
+import uvsd_mov from "../src/assets/uvsd.MOV";
 import type { CodingLanguage } from "../types/global";
 import type { EducationItem, Job, ProjectCard } from "../types/global.js";
-
 
 const navLinks: NavLink[] = [
   {
@@ -190,6 +194,16 @@ const education: EducationItem[] = [
 ];
 const ProjectCards: ProjectCard[] = [
   {
+    name: "uDigi",
+    description:
+      "An esp 32 camera built to capture images onto an SD card, and batch captured images to a live web server for visualization.",
+    simpleSummary: "My own personal camera.",
+    code: ["Python", "ESP-IDF", "C", "FastAPI", "Networks"],
+    repo: "https://github.com/samnne/udigi",
+    website: "",
+    imgURL: udigi_mov,
+  },
+  {
     name: "MarketQuad",
     description:
       "A secure, student-only marketplace built for the University of Victoria community. MarketQuad enforces verified access to eliminate spam and unsafe interactions, enabling trusted peer-to-peer transactions on campus. ",
@@ -247,7 +261,7 @@ const ProjectCards: ProjectCard[] = [
       "Google Cloud Platform (GCP)",
       "Zustand",
       "Tailwind",
-      "CI/CD"
+      "CI/CD",
     ],
     repo: "https://github.com/samnne/benny",
     website: "",
@@ -273,6 +287,16 @@ const ProjectCards: ProjectCard[] = [
     repo: "https://github.com/samnne/u-eyes",
     website: "",
     imgURL: uEyesIMG,
+  },
+  {
+    name: "VST Fingers",
+    description:
+      "A real-time computer vision interface that transforms hand movements into expressive control signals for digital audio workstations. Using live tracking and gesture recognition, VST Fingers maps finger motion to MIDI/OSC parameters, enabling intuitive, touchless interaction with virtual instruments. ",
+    simpleSummary: "A hand-tracking MIDI controller.",
+    code: ["Python 3", "OpenCV", "MediaPipe", "OSC", "Max9", "Audio Processing"],
+    repo: "https://github.com/samnne/vst-fingers",
+    website: "",
+    imgURL: vstfingers,
   },
   {
     name: "Simple Shell Interpreter",
@@ -330,32 +354,27 @@ const ProjectCards: ProjectCard[] = [
   //   website: "https://samnne.github.io/m4macbook/",
   //   imgURL: macbook,
   // },
-  {
-    name: "VST Fingers",
-    description:
-      "A real-time computer vision interface that transforms hand movements into expressive control signals for digital audio workstations. Using live tracking and gesture recognition, VST Fingers maps finger motion to MIDI/OSC parameters, enabling intuitive, touchless interaction with virtual instruments. ",
-    simpleSummary: "A hand-tracking MIDI controller.",
-    code: [
-      "Python 3",
-      "OpenCV",
-      "MediaPipe",
-      "OSC",
-      "Max9",
-      "Audio Processing",
-    ],
-    repo: "https://github.com/samnne/vst-fingers",
-    website: "",
-    imgURL: vstfingers,
-  },
 ];
 const jobs: Job[] = [
+  {
+    company: "SAP",
+    role: "Agile Developer",
+    dateRange: "Incoming Jan 2027",
+    logo: sap_logo,
+    image: "",
+    link: "https://www.sap.com/index.html",
+    bullets: [],
+    tags: [],
+    simpleSummary: "Incoming: Building scalable enterprise software & cloud solutions",
+    location: "Vancouver, BC",
+  },
   {
     company: "UVic Satellite Design",
     role: "Software Engineer",
     dateRange: "Sep 2026 – Present",
     logo: uvsdlogo,
-    image: "", 
-    link: "https://home.uvsd.ca/", 
+    image: uvsd_mov,
+    link: "https://home.uvsd.ca/",
     bullets: [
       "Bridged hardware components using a Raspberry Pi to relay SPI telemetry and video packets to a host PC.",
       "Built a high-speed SPI video pipeline between an nRF5340, a Raspberry Pi, and an output laptop using FreeRTOS, Python, and C to chunk frames and stream them in real time.",

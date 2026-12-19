@@ -1,7 +1,32 @@
 export const poems = [
-    {
-        title: "The Effort it takes to talk",
-        body: `A rushing bee
+  {
+    title: "two voices on one tongue",
+    body: `speak for this is the job,
+trout about from dusk to dawn,
+the practice built the strength that hung,
+reach the end before it can lunge,
+don't be fooled by its promise,
+only this is what brings bliss,
+it seeks to linger like a cyst,
+don't let it be missed.
+
+a breath of life is all the need,
+fighting for air hasn't caused retreat,
+the presence is there, this needs to speak,
+speak for the job is this,
+from dawn to dusk, this'll trout about,
+for its this voice who deserves to shout.
+
+thr crushing waves that drown the shout,
+a dull duel fights it out,
+crumbles leaves that crack in drought,
+jumbles sound to chew the gap,
+not a thing wins when the bell sounds,
+yet again, the shout drowns.`,
+  },
+  {
+    title: "The Effort it takes to talk",
+    body: `A rushing bee
 Focused to leave,
 a compelling action,
 creates an addictive breath
@@ -17,11 +42,11 @@ ears dance to the tune,
 eyes heighten its care,
 Focuses on the bee once chained
 rushing to conclude it's aim
-`
-    },
-    {
-        title: "Same",
-        body: `A beating heart,
+`,
+  },
+  {
+    title: "Same",
+    body: `A beating heart,
 A breathing lung,
 An eye the same,
 A nose to smell,
@@ -30,11 +55,11 @@ An arm that swings,
 A finger that lingers,
 A mouth that speaks,
 All the same, yet,
-All alone.`
-    },
-    {
-        title: "I bleed",
-        body: `If eyes couldn’t bleed
+All alone.`,
+  },
+  {
+    title: "I bleed",
+    body: `If eyes couldn’t bleed
 I would scratch and gnaw until I couldn’t see
 I would poke and crack them and set them free
 
@@ -55,11 +80,11 @@ Maybe I wouldn’t be so scared of the purity of a dove
 If eyes couldn’t bleed
 I would let them see
 But as my pen bleeds on this page
-My eyes just the same.`
-    },
-    {
-        title: "Boundaries",
-        body: `Bound
+My eyes just the same.`,
+  },
+  {
+    title: "Boundaries",
+    body: `Bound
 Mountains of memories held together on paper
 Rigorously filed in a strict order
 Unmoving and unchanged, once it is placed it is uniform for an eternity.
@@ -67,11 +92,11 @@ Bound
 It is praised for its consistency and never normally questioned,
 Although certain enemies wait patiently to alter its luxurious mane
 Despite being steady, it lets down its guard and falls victim to broken spine at large
-Bound.`
-    },
-    {
-        title: "EMPTY",
-        body: `empty, words make a mark,
+Bound.`,
+  },
+  {
+    title: "EMPTY",
+    body: `empty, words make a mark,
 thin, thick, cloudy, altering,
 all foucusing at a point.
 
@@ -84,11 +109,11 @@ barred from feeling, marred its healing.
 It’s no longer matter, it no longer matters.
 glimmer and shine, no time to lie
 no drive to find its engine burned,
-no fire lit, its soul no more, empty`
-    },
-    {
-        title: "JUDGEMENT",
-        body: `I create a scenario that I couldn’t control
+no fire lit, its soul no more, empty`,
+  },
+  {
+    title: "JUDGEMENT",
+    body: `I create a scenario that I couldn’t control
 something sprinted straight to my soul.
 I couldn’t control its path to my storm,
 I couldn’t help but proclaim the hope,
@@ -117,6 +142,7 @@ the wounds, infected.
 the face, mangled.
 the body, altered.
 all of the above,
-and no regrets.`
-    }
-]
+and no regrets.`,
+  },
+];
+

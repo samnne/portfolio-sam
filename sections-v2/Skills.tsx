@@ -18,6 +18,7 @@ const skillGroups: SkillGroup[] = [
       "HTML",
       "CSS",
       "Golang",
+      "Swift",
     ],
   },
   {
@@ -25,16 +26,18 @@ const skillGroups: SkillGroup[] = [
     skills: [
       "React",
       "React Native",
+      "Expo",
       "Next.js",
       "Node.js",
       "Express",
       "FastAPI",
       "Spring Boot",
-      ".NET Core",
       "Redux",
       "Zustand",
       "Tailwind",
       "Bootstrap",
+      "SwiftUI",
+      "ESP-IDF",
     ],
   },
   {
@@ -50,7 +53,7 @@ const skillGroups: SkillGroup[] = [
   },
   {
     category: "Tools",
-    skills: ["Git", "GitHub", "GitLab", "Docker", "Linux", "Figma", "Gemini API"],
+    skills: ["Git", "GitHub", "GitLab", "OpenCode", "Docker", "Linux", "Figma", "Gemini API"],
   },
 ];
 
@@ -94,4 +97,3 @@ const Skills = () => {
 };
 
 export default Skills;
-
