@@ -17,45 +17,60 @@ const Learning = () => {
           <Divider />
 
           {/* Golang */}
-          <article className="lowercase flex flex-col gap-2">
-            <div className="flex justify-between items-center">
-              <a
-                href="https://github.com/samnne/go_playground"
-                target="_blank"
-                rel="noopener noreferrer"
-                className=" link text-lg font-bold"
-              >
-                golang
-              </a>
-              <span className="text-sm">
-                <span className="text-accent font-black">[</span> language{" "}
-                <span className="text-accent font-black">]</span>
-              </span>
-            </div>
-            <p className="text-sm text-background/50">
-              picking up go for backend work. concurrency, goroutines, and building small services.
-            </p>
-          </article>
-          <article className="lowercase flex flex-col gap-2 pt-4">
-            <div className="flex justify-between items-center">
-              <a
-                href="https://github.com/samnne/nature_of_code_neaural_network"
-                target="_blank"
-                rel="noopener noreferrer"
-                className=" link text-lg font-bold"
-              >
-                nature of code (neural networks)
-              </a>
-              <span className="text-sm">
-                <span className="text-accent font-black">[</span> theory{" "}
-                <span className="text-accent font-black">]</span>
-              </span>
-            </div>
-            <p className="text-sm text-background/50">
-              learning about neural networks, generation algorithms, and machine learning in
-              general.
-            </p>
-          </article>
+          <div className="flex flex-col gap-2">
+            <article className="lowercase flex flex-col gap-2">
+              <div className="flex justify-between items-center">
+                <a
+                  href="https://github.com/samnne/go_playground"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className=" link text-lg font-bold"
+                >
+                  golang
+                </a>
+                <span className="text-sm">
+                  <span className="text-accent font-black">[</span> language{" "}
+                  <span className="text-accent font-black">]</span>
+                </span>
+              </div>
+              <p className="text-sm text-background/50">
+                picking up go for backend work. concurrency, goroutines, and building small
+                services.
+              </p>
+            </article>
+            <article className="lowercase flex flex-col gap-2">
+              <div className="flex justify-between items-center">
+                <a className="  text-lg font-bold">swift {"&"} swiftui</a>
+                <span className="text-sm">
+                  <span className="text-accent font-black">[</span> language{" "}
+                  <span className="text-accent font-black">]</span>
+                </span>
+              </div>
+              <p className="text-sm text-background/50">
+                learning swift through swift playground on my iPad to build IOS apps
+              </p>
+            </article>
+            <article className="lowercase flex flex-col gap-2 ">
+              <div className="flex justify-between items-center">
+                <a
+                  href="https://github.com/samnne/nature_of_code_neaural_network"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className=" link text-lg font-bold"
+                >
+                  nature of code (neural networks)
+                </a>
+                <span className="text-sm">
+                  <span className="text-accent font-black">[</span> theory{" "}
+                  <span className="text-accent font-black">]</span>
+                </span>
+              </div>
+              <p className="text-sm text-background/50">
+                learning about neural networks, generation algorithms, and machine learning in
+                general.
+              </p>
+            </article>
+          </div>
           <Divider />
 
           {/* Home Server */}
