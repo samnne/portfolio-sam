@@ -1,5 +1,40 @@
 export const poems = [
   {
+    title: "a dream",
+    body: `yesterday, I was a ghost,
+sifting through barriers to find a host,
+frantic for I can be what I love most,
+to walk across ground that summons the shore,
+I wish that one day I could be adored. 
+Each second without a reward,
+deepens the dread to outscore 
+The hope I possess fails to soar,
+Yesterday I am a ghost.
+
+Today, I am an idea,
+I sniff the unbounded nature of air,
+every day must be taken with care,
+I can’t return to a world absent of more,
+relentless ambition keeps me from before,
+I can’t return to a world where life is poor,
+I’ll chase a time where I grasp the floor,
+I’ll want to live for evermore,
+Today, I’ll be an idea.
+
+Tomorrow, I’ll be my dream,
+Across lifetimes my goal is this,
+In youth this ambition carried this bliss,
+despite the abyss, I check lines on my list,
+fulfillment settles on my lips like a kiss,
+but why do I feel like this,
+propped up to be the end,
+all journeys point to contentment,
+although I didn’t feel the trend,
+with evidence with no proof of a dent,
+yet, I am at the seam,
+tomorrow, I was the dream.`,
+  },
+  {
     title: "two voices on one tongue",
     body: `speak for this is the job,
 trout about from dusk to dawn,
