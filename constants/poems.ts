@@ -14,15 +14,16 @@ a breath of life is all the need,
 fighting for air hasn't caused retreat,
 the presence is there, this needs to speak,
 speak for the job is this,
-from dawn to dusk, this'll trout about,
-for its this voice who deserves to shout.
+from dawn to dusk, this'll trot about,
+for it's this voice who deserves to shout.
 
-thr crushing waves that drown the shout,
+the crushing waves that drown the shout,
 a dull duel fights it out,
 crumbles leaves that crack in drought,
 jumbles sound to chew the gap,
 not a thing wins when the bell sounds,
-yet again, the shout drowns.`,
+yet again, the shout drowns.
+`,
   },
   {
     title: "The Effort it takes to talk",
